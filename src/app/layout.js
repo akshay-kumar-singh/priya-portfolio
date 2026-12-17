@@ -1,4 +1,4 @@
-import { DM_Sans, Plus_Jakarta_Sans } from "next/font/google";
+import { DM_Sans, Fraunces, Plus_Jakarta_Sans } from "next/font/google";
 import { Toaster } from "react-hot-toast";
 import MotionProvider from "./components/MotionProvider";
 import { site } from "./data/site";
@@ -6,6 +6,7 @@ import "./globals.css";
 
 const body = DM_Sans({ subsets: ["latin"], variable: "--font-body", display: "swap" });
 const display = Plus_Jakarta_Sans({ subsets: ["latin"], variable: "--font-display", display: "swap" });
+const serif = Fraunces({ subsets: ["latin"], style: ["italic"], variable: "--font-serif", display: "swap" });
 
 // Netlify sets URL to the site's address during its build, so share cards point at the live site.
 const siteUrl = process.env.URL || "http://localhost:3000";
@@ -24,21 +25,21 @@ export const metadata = {
 };
 
 export const viewport = {
-  themeColor: "#f7f9fc",
+  themeColor: "#fffbfc",
 };
 
 export default function RootLayout({ children }) {
   return (
-    <html lang="en" className={`${body.variable} ${display.variable}`}>
+    <html lang="en" className={`${body.variable} ${display.variable} ${serif.variable}`}>
       <body className="font-sans antialiased">
         <Toaster
           position="bottom-center"
           toastOptions={{
             style: {
               background: "#ffffff",
-              color: "#0f1b33",
-              border: "1px solid #e2e8f0",
-              borderRadius: "0.75rem",
+              color: "#2d1b26",
+              border: "1px solid #f6e1e8",
+              borderRadius: "9999px",
               fontSize: "0.875rem",
             },
           }}

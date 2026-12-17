@@ -12,18 +12,13 @@ export const site = {
   resume: "/Priya_Sah_Resume.pdf",
   // Placeholder illustration. To use a real photo, put it in public/images/ and change this path.
   photo: "/images/avatar.jpg",
-  tagline: "I build fast, friendly web apps with",
-  taglineAccent: "React & Next.js",
+  taglineStart: "Software Engineer crafting",
+  taglineAccent: "fast, friendly",
+  taglineEnd: "web apps with React & Next.js.",
   description:
     "Priya Sah, Software Engineer in Bengaluru, building fast, responsive web apps with React.js, Next.js, and TypeScript.",
   summary:
-    "Software Engineer at Inversa Technosoft, building production web applications for client platforms in fintech, e-commerce, and e-learning, after a software engineering internship at Paywize, a fintech company. I build responsive React.js, Next.js, and TypeScript interfaces — server-rendered pages, reusable components, and cached server state — with a focus on fast page loads and reliable API integration.",
-  stats: [
-    { value: "1+ yr", label: "Building production web apps" },
-    { value: "40%", label: "Faster initial page load" },
-    { value: "60%", label: "Fewer search API calls" },
-    { value: "3", label: "Industries: fintech, e-commerce, e-learning" },
-  ],
+    "Software Engineer with 1+ year of experience building production web applications. At Inversa Technosoft I work on client platforms in fintech, e-commerce, and e-learning, after a software engineering internship at Paywize, a fintech company. I build responsive React.js, Next.js, and TypeScript interfaces with a focus on fast page loads and reliable API integration.",
 };
 
 export const about = {

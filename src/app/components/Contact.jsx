@@ -47,7 +47,7 @@ export default function Contact() {
               <div>
                 <span className="pill">Contact</span>
                 <h2 className="section-title">
-                  Let&apos;s build something <span className="text-accent">together</span>
+                  Let&apos;s build something <span className="accent-serif">together</span>
                 </h2>
                 <p className="lede mt-4">
                   I&apos;m open to software engineering roles where I can build fast, polished web apps. Send a message

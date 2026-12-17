@@ -1,7 +1,7 @@
 # Priya Sah — Portfolio
 
 Personal portfolio site built with Next.js 14 (App Router), Tailwind CSS and Framer Motion.
-Theme: cool white with navy ink and a single blue accent.
+Theme: soft blush with plum ink and a single rose accent.
 
 ## Run locally
 

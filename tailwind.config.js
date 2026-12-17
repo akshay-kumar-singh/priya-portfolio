@@ -14,11 +14,12 @@ module.exports = {
         faint: "var(--text-faint)",
         accent: "var(--accent)",
         "accent-soft": "var(--accent-soft)",
-        navy: "var(--navy)",
+        ink: "var(--ink)",
       },
       fontFamily: {
         sans: ["var(--font-body)", "system-ui", "sans-serif"],
         display: ["var(--font-display)", "system-ui", "sans-serif"],
+        serif: ["var(--font-serif)", "Georgia", "serif"],
       },
       screens: { xs: "475px" },
     },
